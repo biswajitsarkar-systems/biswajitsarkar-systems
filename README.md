@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @biswajitsarkar-systems
 - 👀 I’m interested in programming,listining stories,etc.
-- 🌱 I’m currently learning ethical hacking.
+- 🌱 I’m currently learning professional java backend software development.
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
